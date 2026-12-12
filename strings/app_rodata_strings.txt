@@ -1,0 +1,1606 @@
+0x3c100030  8244c3fa-dirt
+0x3c100050  PROJECT_N7_ID
+0x3c100070  12:14:3
+0x3c100080  Oct 18 202
+0x3c100090  v5.5.5-dirt
+0x3c1001d4  Night7 Worksho
+0x3c1001e4  USB HID Devic
+0x3c1001f4  1234567
+0x3c100200  Surface Dia
+0x3c10032c  Night7 Worksho
+0x3c10033c  USB Uac Devic
+0x3c10034c  1234567
+0x3c100358  N7 ESP32-UA
+0x3c100368  speake
+0x3c100370  microphon
+0x3c1003e0  Night7 Worksho
+0x3c1003f0  USB HID Devic
+0x3c100400  1234567
+0x3c10040c  N7 Dis
+0x3c100418  Night7 Worksho
+0x3c100428  USB Uvc Devic
+0x3c100438  1234567
+0x3c100444  N7 ESP32-UV
+0x3c100454  app_ini
+0x3c100460  I (%lu) %s: Application information
+0x3c100488  I (%lu) %s: Project name:     %
+0x3c1004ac  I (%lu) %s: App version:      %
+0x3c1004d0  I (%lu) %s: Compile time:     %s %
+0x3c1004f8  I (%lu) %s: ELF file SHA256:  %s..
+0x3c100520  I (%lu) %s: ESP-IDF:          %
+0x3c100544  (constraint ignored
+0x3c10055c  efuse_ini
+0x3c100568  I (%lu) %s: Min chip rev:     v%d.%
+0x3c100590  I (%lu) %s: Max chip rev:     v%d.%d %
+0x3c1005bc  I (%lu) %s: Chip rev:         v%d.%
+0x3c1005e4  blk >= 0 && blk < EFUSE_BLK_MA
+0x3c100604  //IDF/components/efuse/src/esp_efuse_utility.
+0x3c100634  num_reg <= (range_read_addr_blocks[blk].end - range_read_addr_blocks[blk].start) / sizeof(uint32_t
+0x3c100698  efus
+0x3c1006a0  E (%lu) %s: Range of data does not match the coding schem
+0x3c1006dc  bits_counter <= req_siz
+0x3c1006f8  cpu_star
+0x3c100704  I (%lu) %s: Pro cpu start user cod
+0x3c10072c  I (%lu) %s: cpu freq: %d H
+0x3c10074c  flash_ret == ESP_O
+0x3c100760  //IDF/components/esp_system/startup_funcs.
+0x3c10078c  I (%lu) %s: Multicore ap
+0x3c1007a8  E (%lu) %s: Running on single core variant of a chip, but app is built with multi-core support
+0x3c10080c  E (%lu) %s: Check that CONFIG_FREERTOS_UNICORE is enabled in menuconfi
+0x3c100858  I (%lu) %s: GPIO %d and %d are used as console UART I/O pin
+0x3c100898  E (%lu) %s: Memprot feature locked after the system reset! Potential safety corruption, rebooting
+0x3c1008fc  E (%lu) %s: Failed to set Memprot feature (0x%08X: %s), rebooting
+0x3c100940  E (%lu) %s: Invalid app image heade
+0x3c10096c  W (%lu) %s: 32 kHz XTAL not found, switching to internal 150 kHz oscillato
+0x3c1009bc  rtc_clk_xtal_freq_get() == SOC_XTAL_FREQ_40
+0x3c1009ec  //IDF/components/esp_system/port/soc/esp32s3/clk.
+0x3c100a24  Dbus write to cache rejecte
+0x3c100a44  Icache sync parameter configuration erro
+0x3c100a70  Icache preload parameter configuration erro
+0x3c100aa0  Dcache sync parameter configuration erro
+0x3c100acc  Dcache preload parameter configuration erro
+0x3c100afc  Write back error occurred while dcache tries to write back to flas
+0x3c100b41  The following backtrace may not indicate the code that caused Cache invalid acces
+0x3c100b94  MMU entry fault erro
+0x3c100bac  Panic handler entered multiple times. Abort panic handling. Rebooting ..
+0x3c100bf8  Guru Meditation Error: Core
+0x3c100c18   panic'ed 
+0x3c100c28  Setting breakpoint at 0
+0x3c100c44   and returning..
+0x3c100c5a  ELF file SHA256:
+0x3c100c6c  Rebooting..
+0x3c100c7c  E (%lu) %s: init function %p has failed (0x%x), abortin
+0x3c100cb8  Unknow
+0x3c100cc0  Debug exception reason:
+0x3c100cdc  SingleStep
+0x3c100ce8  HwBreakpoint
+0x3c100cf8  Watchpoint 1 triggered
+0x3c100d10  Watchpoint 0 triggered
+0x3c100d28  BREAK instr
+0x3c100d38  BREAKN instr
+0x3c100d48  DebugIntr
+0x3c100d54  Memory dump at 0
+0x3c100d68  , error address: 0
+0x3c100d7c  , error size: 0
+0x3c100d90  Cache disabled but cached memory region accesse
+0x3c100dc4  Core
+0x3c100dcc   register dump
+0x3c100de0   was running in ISR context
+0x3c100e00  EPC1    : 0
+0x3c100e10    EPC2    : 0
+0x3c100e20    EPC3    : 0
+0x3c100e30    EPC4    : 0
+0x3c100e40  PC     
+0x3c100e4c  PS     
+0x3c100e58  A0     
+0x3c100e64  A1     
+0x3c100e70  A2     
+0x3c100e7c  A3     
+0x3c100e88  A4     
+0x3c100e94  A5     
+0x3c100ea0  A6     
+0x3c100eac  A7     
+0x3c100eb8  A8     
+0x3c100ec4  A9     
+0x3c100ed0  A10    
+0x3c100edc  A11    
+0x3c100ee8  A12    
+0x3c100ef4  A13    
+0x3c100f00  A14    
+0x3c100f0c  A15    
+0x3c100f18  SAR    
+0x3c100f24  EXCCAUS
+0x3c100f30  EXCVADD
+0x3c100f3c  LBEG   
+0x3c100f48  LEND   
+0x3c100f54  LCOUNT 
+0x3c100f60  Exception was unhandled
+0x3c100f7c  Unknown reaso
+0x3c100f8c  Unhandled debug exceptio
+0x3c100fa8  Double exceptio
+0x3c100fbc  Unhandled kernel exceptio
+0x3c100fd8  Coprocessor exceptio
+0x3c100ff0  Interrupt wdt timeout on CPU
+0x3c101010  Interrupt wdt timeout on CPU
+0x3c101030  Cache erro
+0x3c10103c  IllegalInstructio
+0x3c101050  Syscal
+0x3c101058  InstructionFetchErro
+0x3c101070  LoadStoreErro
+0x3c101080  Level1Interrup
+0x3c101090  Alloc
+0x3c101098  IntegerDivideByZer
+0x3c1010ac  PCValu
+0x3c1010b4  Privilege
+0x3c1010c0  LoadStoreAlignmen
+0x3c1010d4  InstrPDAddrErro
+0x3c1010e8  LoadStorePIFDataErro
+0x3c101100  InstrPIFAddrErro
+0x3c101114  LoadStorePIFAddrErro
+0x3c10112c  InstTLBMis
+0x3c101138  InstTLBMultiHi
+0x3c101148  InstFetchPrivileg
+0x3c10115c  InstrFetchProhibite
+0x3c101174  LoadStoreTLBMis
+0x3c101188  LoadStoreTLBMultihi
+0x3c1011a0  LoadStorePrivileg
+0x3c1011b4  LoadProhibite
+0x3c1011c4  StoreProhibite
+0x3c1011d4  Cp0Di
+0x3c1011dc  Cp1Di
+0x3c1011e4  Cp2Di
+0x3c1011ec  Cp3Di
+0x3c1011f4  Cp4Di
+0x3c1011fc  Cp5Di
+0x3c101204  Cp6Di
+0x3c10120c  Cp7Di
+0x3c101218  Backtrace
+0x3c101228   0x%08lX:0x%08l
+0x3c10123c   |<-CORRUPTE
+0x3c10124c   |<-CONTINUE
+0x3c101264  No Nam
+0x3c10126c  E (%lu) %s: %s(%d): Task snapshot alloc faile
+0x3c10129c  E (%lu) %s: %s(%d): IPC call faile
+0x3c1012c4  DBG HLP
+0x3c1012d0  cpuid == xPortGetCoreID(
+0x3c1012ec  //IDF/components/esp_system/esp_ipc.
+0x3c101314  res == pdTRU
+0x3c101324  ipc
+0x3c10132c  ESP_FAI
+0x3c101338  ESP_O
+0x3c101340  ESP_ERR_NO_ME
+0x3c101350  ESP_ERR_INVALID_AR
+0x3c101364  ESP_ERR_INVALID_STAT
+0x3c10137c  ESP_ERR_INVALID_SIZ
+0x3c101394  ESP_ERR_NOT_FOUN
+0x3c1013a8  ESP_ERR_NOT_SUPPORTE
+0x3c1013c0  ESP_ERR_TIMEOU
+0x3c1013d0  ESP_ERR_INVALID_RESPONS
+0x3c1013ec  ESP_ERR_INVALID_CR
+0x3c101400  ESP_ERR_INVALID_VERSIO
+0x3c101418  ESP_ERR_INVALID_MA
+0x3c10142c  ESP_ERR_NOT_FINISHE
+0x3c101444  ESP_ERR_NOT_ALLOWE
+0x3c101458  ESP_ERR_NVS_BAS
+0x3c10146c  ESP_ERR_NVS_NOT_INITIALIZE
+0x3c101488  ESP_ERR_NVS_NOT_FOUN
+0x3c1014a0  ESP_ERR_NVS_TYPE_MISMATC
+0x3c1014bc  ESP_ERR_NVS_READ_ONL
+0x3c1014d4  ESP_ERR_NVS_NOT_ENOUGH_SPAC
+0x3c1014f4  ESP_ERR_NVS_INVALID_NAM
+0x3c101510  ESP_ERR_NVS_INVALID_HANDL
+0x3c10152c  ESP_ERR_NVS_REMOVE_FAILE
+0x3c101548  ESP_ERR_NVS_KEY_TOO_LON
+0x3c101564  ESP_ERR_NVS_PAGE_FUL
+0x3c10157c  ESP_ERR_NVS_INVALID_STAT
+0x3c101598  ESP_ERR_NVS_INVALID_LENGT
+0x3c1015b4  ESP_ERR_NVS_NO_FREE_PAGE
+0x3c1015d0  ESP_ERR_NVS_VALUE_TOO_LON
+0x3c1015ec  ESP_ERR_NVS_PART_NOT_FOUN
+0x3c101608  ESP_ERR_NVS_NEW_VERSION_FOUN
+0x3c101628  ESP_ERR_NVS_XTS_ENCR_FAILE
+0x3c101644  ESP_ERR_NVS_XTS_DECR_FAILE
+0x3c101660  ESP_ERR_NVS_XTS_CFG_FAILE
+0x3c10167c  ESP_ERR_NVS_XTS_CFG_NOT_FOUN
+0x3c10169c  ESP_ERR_NVS_ENCR_NOT_SUPPORTE
+0x3c1016bc  ESP_ERR_NVS_KEYS_NOT_INITIALIZE
+0x3c1016e0  ESP_ERR_NVS_CORRUPT_KEY_PAR
+0x3c101700  ESP_ERR_NVS_CONTENT_DIFFER
+0x3c10171c  ESP_ERR_NVS_WRONG_ENCRYPTIO
+0x3c10173c  ESP_ERR_OTA_BAS
+0x3c101750  ESP_ERR_OTA_PARTITION_CONFLIC
+0x3c101770  ESP_ERR_OTA_SELECT_INFO_INVALI
+0x3c101790  ESP_ERR_OTA_VALIDATE_FAILE
+0x3c1017ac  ESP_ERR_OTA_SMALL_SEC_VE
+0x3c1017c8  ESP_ERR_OTA_ROLLBACK_FAILE
+0x3c1017e4  ESP_ERR_OTA_ROLLBACK_INVALID_STAT
+0x3c101808  ESP_ERR_EFUS
+0x3c101818  ESP_OK_EFUSE_CN
+0x3c10182c  ESP_ERR_EFUSE_CNT_IS_FUL
+0x3c101848  ESP_ERR_EFUSE_REPEATED_PRO
+0x3c101864  ESP_ERR_CODIN
+0x3c101874  ESP_ERR_NOT_ENOUGH_UNUSED_KEY_BLOCK
+0x3c10189c  ESP_ERR_DAMAGED_READIN
+0x3c1018b4  ESP_ERR_IMAGE_BAS
+0x3c1018c8  ESP_ERR_IMAGE_FLASH_FAI
+0x3c1018e4  ESP_ERR_IMAGE_INVALI
+0x3c1018fc  ESP_ERR_WIFI_BAS
+0x3c101910  ESP_ERR_WIFI_NOT_INI
+0x3c101928  ESP_ERR_WIFI_NOT_STARTE
+0x3c101944  ESP_ERR_WIFI_NOT_STOPPE
+0x3c101960  ESP_ERR_WIFI_I
+0x3c101970  ESP_ERR_WIFI_MOD
+0x3c101984  ESP_ERR_WIFI_STAT
+0x3c101998  ESP_ERR_WIFI_CON
+0x3c1019ac  ESP_ERR_WIFI_NV
+0x3c1019c0  ESP_ERR_WIFI_MA
+0x3c1019d4  ESP_ERR_WIFI_SSI
+0x3c1019e8  ESP_ERR_WIFI_PASSWOR
+0x3c101a00  ESP_ERR_WIFI_TIMEOU
+0x3c101a18  ESP_ERR_WIFI_WAKE_FAI
+0x3c101a30  ESP_ERR_WIFI_WOULD_BLOC
+0x3c101a4c  ESP_ERR_WIFI_NOT_CONNEC
+0x3c101a68  ESP_ERR_WIFI_POS
+0x3c101a7c  ESP_ERR_WIFI_INIT_STAT
+0x3c101a94  ESP_ERR_WIFI_STOP_STAT
+0x3c101aac  ESP_ERR_WIFI_NOT_ASSO
+0x3c101ac4  ESP_ERR_WIFI_TX_DISALLO
+0x3c101ae0  ESP_ERR_WIFI_TWT_FUL
+0x3c101af8  ESP_ERR_WIFI_TWT_SETUP_TIMEOU
+0x3c101b18  ESP_ERR_WIFI_TWT_SETUP_TXFAI
+0x3c101b38  ESP_ERR_WIFI_TWT_SETUP_REJEC
+0x3c101b58  ESP_ERR_WIFI_DISCAR
+0x3c101b70  ESP_ERR_WIFI_ROC_IN_PROGRES
+0x3c101b90  ESP_ERR_WIFI_REGISTRA
+0x3c101ba8  ESP_ERR_WIFI_WPS_TYP
+0x3c101bc0  ESP_ERR_WIFI_WPS_S
+0x3c101bd4  ESP_ERR_ESPNOW_BAS
+0x3c101be8  ESP_ERR_ESPNOW_NOT_INI
+0x3c101c00  ESP_ERR_ESPNOW_AR
+0x3c101c14  ESP_ERR_ESPNOW_NO_ME
+0x3c101c2c  ESP_ERR_ESPNOW_FUL
+0x3c101c40  ESP_ERR_ESPNOW_NOT_FOUN
+0x3c101c5c  ESP_ERR_ESPNOW_INTERNA
+0x3c101c74  ESP_ERR_ESPNOW_EXIS
+0x3c101c8c  ESP_ERR_ESPNOW_I
+0x3c101ca0  ESP_ERR_ESPNOW_CHA
+0x3c101cb4  ESP_ERR_DPP_FAILUR
+0x3c101cc8  ESP_ERR_DPP_TX_FAILUR
+0x3c101ce0  ESP_ERR_DPP_INVALID_ATT
+0x3c101cfc  ESP_ERR_DPP_AUTH_TIMEOU
+0x3c101d18  ESP_ERR_DPP_INVALID_LIS
+0x3c101d34  ESP_ERR_DPP_CONF_TIMEOU
+0x3c101d50  ESP_ERR_MESH_BAS
+0x3c101d64  ESP_ERR_MESH_WIFI_NOT_STAR
+0x3c101d80  ESP_ERR_MESH_NOT_INI
+0x3c101d98  ESP_ERR_MESH_NOT_CONFI
+0x3c101db0  ESP_ERR_MESH_NOT_STAR
+0x3c101dc8  ESP_ERR_MESH_NOT_SUPPOR
+0x3c101de4  ESP_ERR_MESH_NOT_ALLOWE
+0x3c101e00  ESP_ERR_MESH_NO_MEMOR
+0x3c101e18  ESP_ERR_MESH_ARGUMEN
+0x3c101e30  ESP_ERR_MESH_EXCEED_MT
+0x3c101e48  ESP_ERR_MESH_TIMEOU
+0x3c101e60  ESP_ERR_MESH_DISCONNECTE
+0x3c101e7c  ESP_ERR_MESH_QUEUE_FAI
+0x3c101e94  ESP_ERR_MESH_QUEUE_FUL
+0x3c101eac  ESP_ERR_MESH_NO_PARENT_FOUN
+0x3c101ecc  ESP_ERR_MESH_NO_ROUTE_FOUN
+0x3c101ee8  ESP_ERR_MESH_OPTION_NUL
+0x3c101f04  ESP_ERR_MESH_OPTION_UNKNOW
+0x3c101f20  ESP_ERR_MESH_XON_NO_WINDO
+0x3c101f3c  ESP_ERR_MESH_INTERFAC
+0x3c101f54  ESP_ERR_MESH_DISCARD_DUPLICAT
+0x3c101f74  ESP_ERR_MESH_DISCAR
+0x3c101f8c  ESP_ERR_MESH_VOTIN
+0x3c101fa0  ESP_ERR_MESH_XMI
+0x3c101fb4  ESP_ERR_MESH_QUEUE_REA
+0x3c101fcc  ESP_ERR_MESH_P
+0x3c101fdc  ESP_ERR_MESH_RECV_RELEAS
+0x3c101ff8  ESP_ERR_ESP_NETIF_BAS
+0x3c102010  ESP_ERR_ESP_NETIF_INVALID_PARAM
+0x3c102034  ESP_ERR_ESP_NETIF_IF_NOT_READ
+0x3c102054  ESP_ERR_ESP_NETIF_DHCPC_START_FAILE
+0x3c10207c  ESP_ERR_ESP_NETIF_DHCP_ALREADY_STARTE
+0x3c1020a4  ESP_ERR_ESP_NETIF_DHCP_ALREADY_STOPPE
+0x3c1020cc  ESP_ERR_ESP_NETIF_NO_ME
+0x3c1020e8  ESP_ERR_ESP_NETIF_DHCP_NOT_STOPPE
+0x3c10210c  ESP_ERR_ESP_NETIF_DRIVER_ATTACH_FAILE
+0x3c102134  ESP_ERR_ESP_NETIF_INIT_FAILE
+0x3c102154  ESP_ERR_ESP_NETIF_DNS_NOT_CONFIGURE
+0x3c10217c  ESP_ERR_ESP_NETIF_MLD6_FAILE
+0x3c10219c  ESP_ERR_ESP_NETIF_IP6_ADDR_FAILE
+0x3c1021c0  ESP_ERR_ESP_NETIF_DHCPS_START_FAILE
+0x3c1021e8  ESP_ERR_ESP_NETIF_TX_FAILE
+0x3c102204  ESP_ERR_FLASH_BAS
+0x3c102218  ESP_ERR_FLASH_OP_FAI
+0x3c102230  ESP_ERR_FLASH_OP_TIMEOU
+0x3c10224c  ESP_ERR_FLASH_NOT_INITIALISE
+0x3c10226c  ESP_ERR_FLASH_UNSUPPORTED_HOS
+0x3c10228c  ESP_ERR_FLASH_UNSUPPORTED_CHI
+0x3c1022ac  ESP_ERR_FLASH_PROTECTE
+0x3c1022c4  ESP_ERR_HTTP_BAS
+0x3c1022d8  ESP_ERR_HTTP_MAX_REDIREC
+0x3c1022f4  ESP_ERR_HTTP_CONNEC
+0x3c10230c  ESP_ERR_HTTP_WRITE_DAT
+0x3c102324  ESP_ERR_HTTP_FETCH_HEADE
+0x3c102340  ESP_ERR_HTTP_INVALID_TRANSPOR
+0x3c102360  ESP_ERR_HTTP_CONNECTIN
+0x3c102378  ESP_ERR_HTTP_EAGAI
+0x3c10238c  ESP_ERR_HTTP_CONNECTION_CLOSE
+0x3c1023ac  ESP_ERR_HTTP_NOT_MODIFIE
+0x3c1023c8  ESP_ERR_HTTP_RANGE_NOT_SATISFIABL
+0x3c1023ec  ESP_ERR_HTTP_READ_TIMEOU
+0x3c102408  ESP_ERR_HTTP_INCOMPLETE_DAT
+0x3c102428  ESP_ERR_HTTP_REDIRECT_DOWNGRAD
+0x3c102448  ESP_ERR_ESP_TLS_BAS
+0x3c102460  ESP_ERR_ESP_TLS_CANNOT_RESOLVE_HOSTNAM
+0x3c102488  ESP_ERR_ESP_TLS_CANNOT_CREATE_SOCKE
+0x3c1024b0  ESP_ERR_ESP_TLS_UNSUPPORTED_PROTOCOL_FAMIL
+0x3c1024dc  ESP_ERR_ESP_TLS_FAILED_CONNECT_TO_HOS
+0x3c102504  ESP_ERR_ESP_TLS_SOCKET_SETOPT_FAILE
+0x3c10252c  ESP_ERR_ESP_TLS_CONNECTION_TIMEOU
+0x3c102550  ESP_ERR_ESP_TLS_SE_FAILE
+0x3c10256c  ESP_ERR_ESP_TLS_TCP_CLOSED_FI
+0x3c10258c  ESP_ERR_ESP_TLS_SERVER_HANDSHAKE_TIMEOU
+0x3c1025b8  ESP_ERR_MBEDTLS_CERT_PARTLY_O
+0x3c1025d8  ESP_ERR_MBEDTLS_CTR_DRBG_SEED_FAILE
+0x3c102600  ESP_ERR_MBEDTLS_SSL_SET_HOSTNAME_FAILE
+0x3c102628  ESP_ERR_MBEDTLS_SSL_CONFIG_DEFAULTS_FAILE
+0x3c102654  ESP_ERR_MBEDTLS_SSL_CONF_ALPN_PROTOCOLS_FAILE
+0x3c102684  ESP_ERR_MBEDTLS_X509_CRT_PARSE_FAILE
+0x3c1026ac  ESP_ERR_MBEDTLS_SSL_CONF_OWN_CERT_FAILE
+0x3c1026d8  ESP_ERR_MBEDTLS_SSL_SETUP_FAILE
+0x3c1026fc  ESP_ERR_MBEDTLS_SSL_WRITE_FAILE
+0x3c102720  ESP_ERR_MBEDTLS_PK_PARSE_KEY_FAILE
+0x3c102744  ESP_ERR_MBEDTLS_SSL_HANDSHAKE_FAILE
+0x3c10276c  ESP_ERR_MBEDTLS_SSL_CONF_PSK_FAILE
+0x3c102790  ESP_ERR_MBEDTLS_SSL_TICKET_SETUP_FAILE
+0x3c1027b8  ESP_ERR_MBEDTLS_SSL_READ_FAILE
+0x3c1027d8  ESP_ERR_WOLFSSL_SSL_SET_HOSTNAME_FAILE
+0x3c102800  ESP_ERR_WOLFSSL_SSL_CONF_ALPN_PROTOCOLS_FAILE
+0x3c102830  ESP_ERR_WOLFSSL_CERT_VERIFY_SETUP_FAILE
+0x3c10285c  ESP_ERR_WOLFSSL_KEY_VERIFY_SETUP_FAILE
+0x3c102884  ESP_ERR_WOLFSSL_SSL_HANDSHAKE_FAILE
+0x3c1028ac  ESP_ERR_WOLFSSL_CTX_SETUP_FAILE
+0x3c1028d0  ESP_ERR_WOLFSSL_SSL_SETUP_FAILE
+0x3c1028f4  ESP_ERR_WOLFSSL_SSL_WRITE_FAILE
+0x3c102918  ESP_ERR_HTTPS_OTA_BAS
+0x3c102930  ESP_ERR_HTTPS_OTA_IN_PROGRES
+0x3c102950  ESP_ERR_PING_BAS
+0x3c102964  ESP_ERR_PING_INVALID_PARAM
+0x3c102980  ESP_ERR_PING_NO_ME
+0x3c102994  ESP_ERR_HTTPD_BAS
+0x3c1029a8  ESP_ERR_HTTPD_HANDLERS_FUL
+0x3c1029c4  ESP_ERR_HTTPD_HANDLER_EXIST
+0x3c1029e4  ESP_ERR_HTTPD_INVALID_RE
+0x3c102a00  ESP_ERR_HTTPD_RESULT_TRUN
+0x3c102a1c  ESP_ERR_HTTPD_RESP_HD
+0x3c102a34  ESP_ERR_HTTPD_RESP_SEN
+0x3c102a4c  ESP_ERR_HTTPD_ALLOC_ME
+0x3c102a64  ESP_ERR_HTTPD_TAS
+0x3c102a78  ESP_ERR_HW_CRYPTO_BAS
+0x3c102a90  ESP_ERR_HW_CRYPTO_DS_HMAC_FAI
+0x3c102ab0  ESP_ERR_HW_CRYPTO_DS_INVALID_KE
+0x3c102ad4  ESP_ERR_HW_CRYPTO_DS_INVALID_DIGES
+0x3c102af8  ESP_ERR_HW_CRYPTO_DS_INVALID_PADDIN
+0x3c102b20  ESP_ERR_MEMPROT_BAS
+0x3c102b38  ESP_ERR_MEMPROT_MEMORY_TYPE_INVALI
+0x3c102b5c  ESP_ERR_MEMPROT_SPLIT_ADDR_INVALI
+0x3c102b80  ESP_ERR_MEMPROT_SPLIT_ADDR_OUT_OF_RANG
+0x3c102ba8  ESP_ERR_MEMPROT_SPLIT_ADDR_UNALIGNE
+0x3c102bd0  ESP_ERR_MEMPROT_UNIMGMT_BLOCK_INVALI
+0x3c102bf8  ESP_ERR_MEMPROT_WORLD_INVALI
+0x3c102c18  ESP_ERR_MEMPROT_AREA_INVALI
+0x3c102c38  ESP_ERR_MEMPROT_CPUID_INVALI
+0x3c102c58  i == 0 || s_log_cache[(i - 1) / 2].generation < s_log_cache[i].generatio
+0x3c102ca4  //IDF/components/log/src/log_level/tag_log_level/cache/log_binary_heap.
+0x3c102cf0  min_free_bytes_monitoring.values != NULL && "not enough memory to store min_free_bytes value
+0x3c102d50  //IDF/components/heap/heap_caps.
+0x3c102d74  hea
+0x3c102d7c  heap_size <= HEAP_SIZE_MA
+0x3c102d98  //IDF/components/heap/heap_caps_init.
+0x3c102dc0  heap_ini
+0x3c102dcc  I (%lu) %s: Initializing. RAM available for dynamic allocation
+0x3c102e10  heap_idx <= num_heap
+0x3c102e28  I (%lu) %s: At %08X len %08X (%d KiB): %
+0x3c102e54  heap_idx == num_heap
+0x3c102e6c  SLIST_EMPTY(&registered_heaps
+0x3c102e8c  heaps_array != NUL
+0x3c102ea0  start_pt
+0x3c102eac  //IDF/components/heap/multi_heap.
+0x3c102ed0  use
+0x3c102ed8  fre
+0x3c102ee1  %p %s size: %x (%p
+0x3c102ef8  !block_is_last(block
+0x3c102f10  //IDF/components/heap/tlsf/tlsf_block_functions.
+0x3c102f44  tlsf_add_pool: Memory must be aligned by %u bytes
+0x3c102f78  tlsf_add_pool: Memory size must be between %u and %u bytes
+0x3c102fb8  current && "free list cannot have a null entry
+0x3c102fe8  //IDF/components/heap/tlsf/tlsf_control_functions.
+0x3c10301c  block_to_ptr(block) == align_ptr(block_to_ptr(block), ALIGN_SIZE) && "block not aligned properly
+0x3c103080  block_is_free(block) && "block should be free
+0x3c1030b0  //IDF/components/heap/tlsf/tlsf.
+0x3c1030d4  !block_is_free(block_next(block)) && "next block should not be free
+0x3c10311c  block_size(block_next(block)) == 0 && "next block size should be zero
+0x3c103164  prev && "prev_free field can not be null
+0x3c103190  next && "next_free field can not be null
+0x3c1031bc  tlsf_create: Memory must be aligned to %u bytes
+0x3c1031f0  ALIGN_SIZE == control->small_block_size / control->sl_index_coun
+0x3c103234  reserved[i].start <= reserved[i].en
+0x3c10325c  //IDF/components/heap/port/memory_layout_utils.
+0x3c103290  reserved[i + 1].start > reserved[i].star
+0x3c1032bc  memory_layou
+0x3c1032cc  E (%lu) %s: SOC_RESERVE_MEMORY_REGION region range 0x%08x - 0x%08x overlaps with 0x%08x - 0x%08
+0x3c103334  DRA
+0x3c10333c  IRA
+0x3c103344  SPIRA
+0x3c10334c  RTCRA
+0x3c103354  heap != NULL && "free() target pointer is outside heap areas
+0x3c103394  //IDF/components/heap/heap_caps_base.
+0x3c1033bc  esp_ptr_in_diram_dram((void *)dstart) || esp_ptr_in_rtc_dram_fast((void *)dstart
+0x3c103410  esp_ptr_in_diram_dram((void *)dend) || esp_ptr_in_rtc_dram_fast((void *)dend
+0x3c103460  (dstart & 3) == 
+0x3c103474  (dend & 3) == 
+0x3c103484  heap != NULL && "realloc() pointer is outside heap areas
+0x3c1034c0  old_size > 
+0x3c1034d0  !((vd->flags & VECDESC_FL_SHARED) && (vd->flags & VECDESC_FL_NONSHARED)
+0x3c10351c  //IDF/components/esp_hw_support/intr_alloc.
+0x3c10354c  svd != NUL
+0x3c103558  intr_allo
+0x3c103564  E (%lu) %s: No free interrupt inputs for %s interrupt (flags 0x%X
+0x3c1035a8  intr_num >= 0 && intr_num < SOC_CPU_INTR_NU
+0x3c1035d8  //IDF/components/esp_hw_support/include/esp_cpu.
+0x3c103610  periph < PERIPH_MODULE_MA
+0x3c10362c  //IDF/components/esp_hw_support/periph_ctrl.
+0x3c10365c  W (%lu) %s: phy module clock bits 0x%x, required 0x%
+0x3c103694  sleep_gpi
+0x3c1036a0  I (%lu) %s: Configure to isolate all GPIO pins in sleep stat
+0x3c1036e0  Enabl
+0x3c1036e8  Disabl
+0x3c1036f0  I (%lu) %s: %s automatic switching of GPIO sleep configuratio
+0x3c103730  rtcini
+0x3c103738  W (%lu) %s: o_code calibration fai
+0x3c103760  slowclk_cycle
+0x3c103770  //IDF/components/esp_hw_support/port/esp32s3/rtc_time.
+0x3c1037a8  perio
+0x3c1037b0  sar_periph_ctr
+0x3c1037c0  E (%lu) %s: %s called, but s_sar_power_on_cnt == 
+0x3c1037f4  Fatal error: Main I/D split line configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103854  Fatal error: IRAM0 I_0 split line configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c1038b4  Fatal error: IRAM0 I_1 split line configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103914  Fatal error: DRAM0 D_0 split line configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103974  Fatal error: DRAM0 D_1 split line configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c1039d4  Fatal error: IRAM0 PMS AREA_0 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103a30  Fatal error: IRAM0 PMS AREA_1 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103a8c  Fatal error: IRAM0 PMS AREA_2 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103ae8  Fatal error: IRAM0 PMS AREA_3 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103b44  Fatal error: DRAM0 PMS AREA_0 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103ba0  Fatal error: DRAM0 PMS AREA_1 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103bfc  Fatal error: DRAM0 PMS AREA_2 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103c58  Fatal error: DRAM0 PMS AREA_3 configuration corrupted (expected 0x%08lX, stored 0x%08lX
+0x3c103cb4  Fatal error: IRAM0 PMS configuration corrupted (memory protection not enabled on core %d
+0x3c103d10  Fatal error: DRAM0 PMS configuration corrupted (memory protection not enabled on core %d
+0x3c103d6c  Fatal error: IRAM0 PMS configuration corrupted (memory protection not locked - split address lock
+0x3c103dd0  Fatal error: IRAM0 PMS configuration corrupted (memory protection not locked - global PMS lock
+0x3c103e34  Fatal error: IRAM0 PMS configuration corrupted (memory protection not locked - monitor lock on core %d
+0x3c103ea0  Fatal error: DRAM0 PMS configuration corrupted (memory protection not locked - split address lock
+0x3c103f04  Fatal error: DRAM0 PMS configuration corrupted (memory protection not locked - global PMS lock
+0x3c103f68  Fatal error: DRAM0 PMS configuration corrupted (memory protection not locked - monitor lock on core %d
+0x3c103fd4  core_id >= 0 && core_id < SOC_CPU_CORES_NUM && intr_desc_ret != NUL
+0x3c10401c  //IDF/components/esp_hw_support/port/esp32s3/esp_cpu_intr.
+0x3c104058  REGI2
+0x3c104060  slee
+0x3c104068  E (%lu) %s: Registered deepsleep callbacks exceeds MAX_DSLP_HOOK
+0x3c1040ac  s_cache_suspend_cnt >= 0 && DRAM_STR("cache resume doesn't match suspend ops"
+0x3c1040fc  //IDF/components/esp_hw_support/sleep_modes.
+0x3c10412c  (io_mask & mode_mask) == io_mask || (io_mask & mode_mask) == 
+0x3c10416c  /IDF/components/hal/esp32s3/include/hal/rtc_cntl_ll.
+0x3c1041a4  E (%lu) %s: Deep sleep request is rejecte
+0x3c1041d0  ESP_SLEEP_RTC_USE_RC_FAST_MOD
+0x3c1041f0  ESP_SLEEP_DIG_USE_RC_FAST_MOD
+0x3c104210  ESP_SLEEP_USE_ADC_TSEN_MONITOR_MOD
+0x3c104234  ESP_SLEEP_ULTRA_LOW_MOD
+0x3c104250  ESP_SLEEP_RTC_FAST_USE_XTAL_MOD
+0x3c104274  ESP_SLEEP_DIG_USE_XTAL_MOD
+0x3c104290  ESP_SLEEP_LP_USE_XTAL_MOD
+0x3c1042ac  ESP_SLEEP_VBAT_POWER_DEEPSLEEP_MOD
+0x3c1042d0  W (%lu) %s: %s disabled multiple times!! (If this log appears only once after OTA upgrade, it can be ignored.
+0x3c104340  ENABLE
+0x3c104348  DISABLE
+0x3c104354  %s : %s (cnt = %ld
+0x3c10436c  main_tas
+0x3c104378  I (%lu) %s: Started on CPU%
+0x3c104398  esp_task_wdt_init(&twdt_config
+0x3c1043b8  /IDF/components/freertos/app_startup.
+0x3c1043e0  I (%lu) %s: Calling app_main(
+0x3c104400  I (%lu) %s: Returned from app_main(
+0x3c104428  mai
+0x3c104430  //IDF/components/freertos/app_startup.
+0x3c104458  pxQueueSetContaine
+0x3c10446c  //IDF/components/freertos/FreeRTOS-Kernel/queue.
+0x3c1044a0  pxQueueSetContainer->uxMessagesWaiting < pxQueueSetContainer->uxLengt
+0x3c1044e8  pxQueu
+0x3c1044f0  xReturn != ( ( ( BaseType_t ) 0 ) 
+0x3c104514  pxStaticQueu
+0x3c104524  xSize == sizeof( Queue_t 
+0x3c104540  pxNewQueu
+0x3c10454c  ppxStaticQueu
+0x3c10455c  xSemaphor
+0x3c104568  xHandl
+0x3c104570  !( ( pvItemToQueue == ((void *)0) ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) 
+0x3c1045c8  !( ( xCopyPosition == ( ( BaseType_t ) 2 ) ) && ( pxQueue->uxLength != 1 ) 
+0x3c104618  !( ( xTaskGetSchedulerState() == ( ( BaseType_t ) 0 ) ) && ( xTicksToWait != 0 ) 
+0x3c10466c  pxMute
+0x3c104674  pxQueue->uxItemSize == 
+0x3c104690  !( ( pxQueue->pcHead == ((void *)0) ) && ( pxQueue->u.xSemaphore.xMutexHolder != ((void *)0) ) 
+0x3c1046f4  ( pxQueue 
+0x3c104700  !( ( ( pvBuffer ) == ((void *)0) ) && ( ( pxQueue )->uxItemSize != ( UBaseType_t ) 0U ) 
+0x3c10475c  !( ( pvBuffer == ((void *)0) ) && ( pxQueue->uxItemSize != ( UBaseType_t ) 0U ) 
+0x3c1047b0  xQueu
+0x3c1047b8  uxTaskPriority < ( 25 
+0x3c1047d0  //IDF/components/freertos/FreeRTOS-Kernel/tasks.
+0x3c104804  pxTCB->ucStaticallyAllocated == ( ( uint8_t ) 2 
+0x3c104838  uxPriority < ( 25 
+0x3c10484c  ( ( xTaskGetSchedulerState() == ( ( BaseType_t ) 0 ) ) ? ( ( BaseType_t ) 1 ) : ( ( BaseType_t ) 0 ) ) == ( ( BaseType_t ) 0 
+0x3c1048cc  pxPreviousWakeTim
+0x3c1048e0  ( xTimeIncrement > 0U 
+0x3c1048f8  pxTC
+0x3c104900  uxNewPriority < ( 25 
+0x3c104918  xTaskToResum
+0x3c104928  ( ( ( ( BaseType_t ) xCoreID ) >= 0 && ( ( BaseType_t ) xCoreID ) < 2 ) ? ( ( BaseType_t ) 1 ) : ( ( BaseType_t ) 0 ) ) == ( ( BaseType_t ) 1 
+0x3c1049b8  //IDF/components/freertos/esp_additions/freertos_tasks_c_additions.
+0x3c104a00  ( xIdleTaskHandle[ xCoreID ] != ((void *)0) 
+0x3c104a30  xPortGetCoreID() == 
+0x3c104a48  ( ( ( ( pxDelayedTaskList )->uxNumberOfItems == ( UBaseType_t ) 0 ) ? ( ( BaseType_t ) 1 ) : ( ( BaseType_t ) 0 ) ) 
+0x3c104ac0  ( ( xTaskGetSchedulerState() == ( ( BaseType_t ) 0 ) ) ? ( ( BaseType_t ) 1 ) : ( ( BaseType_t ) 0 ) ) == ( ( BaseType_t ) 1 
+0x3c104b40  xTaskScheduled == ( ( BaseType_t ) 1 
+0x3c104b68  uxSchedulerSuspended[ xCurCoreID ] == 
+0x3c104b90  pxEventLis
+0x3c104b9c  pxUnblockedTC
+0x3c104bac  uxSchedulerSuspended[ uxPendCore ] != ( UBaseType_t ) 0
+0x3c104be8  uxSchedulerSuspended[ xPendingListCore ] != ( UBaseType_t ) 0
+0x3c104c28  pxTimeOu
+0x3c104c34  pxTicksToWai
+0x3c104c44  pxTCB == pxCurrentTCBs[ xPortGetCoreID() 
+0x3c104c70  pxTCB->uxMutexesHel
+0x3c104c88  pxTCB != pxCurrentTCBs[ xPortGetCoreID() 
+0x3c104cb4  uxIndexToWait < 
+0x3c104cc8  uxIndexToNotify < 
+0x3c104cdc  xTaskToNotif
+0x3c104cec  xTickCount == ( TickType_t ) 
+0x3c104d0c  ( ( &( pxTCB->xEventListItem ) )->pxContainer ) == ((void *)0
+0x3c104d4c  xCoreID != 
+0x3c104d5c  ( ( ( ( BaseType_t ) xCoreID ) >= 0 && ( ( BaseType_t ) xCoreID ) < 2 ) ? ( ( BaseType_t ) 1 ) : ( ( BaseType_t ) 0 ) ) == ( ( BaseType_t ) 1 ) || xCoreID == ( ( BaseType_t ) 0x7FFFFFFF 
+0x3c104e18  xPortcheckValidStackMem(puxStackBuffer
+0x3c104e40  xPortCheckValidTCBMem(pxTaskBuffer
+0x3c104e64  xSize == sizeof( TCB_t 
+0x3c104e80  xReturn != ( -1 
+0x3c104e94  (uxStackPointer & ( 0x000f )) == 
+0x3c104eb8  //IDF/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.
+0x3c104efc  loc
+0x3c104f04  //IDF/components/esp_hw_support/include/spinlock.
+0x3c104f38  lock->count > 0 && lock->count < 0xF
+0x3c104f60  lock->owner == core_owner_i
+0x3c104f80  lock->count == 
+0x3c104f94  lock->owner == SPINLOCK_FREE || lock->owner == other_core_owner_i
+0x3c104fd8  lock->count < 0xF
+0x3c104fec  core_owner_id == lock->owne
+0x3c10500c  lock->count < 0x10
+0x3c105020  nesting > 
+0x3c10502c  ***ERROR*** A stack overflow in task
+0x3c105054   has been detected
+0x3c105068  FreeRTO
+0x3c105074  E (%lu) %s: Fatal error: TLSP deletion callback at index %d overwritten with non-excutable pointer %
+0x3c1050dc  pxTCBBufferTemp != NUL
+0x3c1050f4  //IDF/components/freertos/port_common.
+0x3c10511c  pxStackBufferTemp != NUL
+0x3c105138  esp_intr_alloc(ETS_SYSTIMER_TARGET0_INTR_SOURCE + cpuid, ESP_INTR_FLAG_IRAM | level, SysTickIsrHandler, &systimer_hal, NULL
+0x3c1051b8  /IDF/components/freertos/port_systick.
+0x3c1051e0  /dev/consol
+0x3c1051f0  h != ((void *)0
+0x3c105204  //IDF/components/newlib/src/locks.
+0x3c105228  xQueueGetMutexHolder( ( h ) ) == ((void *)0
+0x3c105258  lock != NULL && "Uninitialized lock used
+0x3c105284  handle == (SemaphoreHandle_t) &s_common_mute
+0x3c1052b4  handle == (SemaphoreHandle_t) &s_common_recursive_mute
+0x3c1052ec  false && "Failed to find pthread for current task!
+0x3c105320  //IDF/components/pthread/pthread.
+0x3c105344  false && "Failed to unlock mutex!
+0x3c105368  tls != NUL
+0x3c105374  //IDF/components/pthread/pthread_local_storage.
+0x3c1053a8  system_tim
+0x3c1053b4  W (%lu) %s: Register shutdown handler failed, err = 0x%
+0x3c1053f0  alarm_id < sizeof(timestamp_id) / sizeof(timestamp_id[0]
+0x3c10542c  //IDF/components/esp_timer/src/esp_timer_impl_systimer.
+0x3c105468  esp_timer_systime
+0x3c10547c  E (%lu) %s: timer ISR is already initialize
+0x3c1054ac  E (%lu) %s: esp_intr_alloc failed (0x%x
+0x3c1054d8  E (%lu) %s: Can not enable ISR (0x%0x
+0x3c105500  ret == ESP_O
+0x3c105510  //IDF/components/esp_psram/system_layer/esp_psram.
+0x3c105544  I (%lu) %s: Found %luMB PSRAM devic
+0x3c10556c  I (%lu) %s: Speed: %dMH
+0x3c105588  E (%lu) %s: No enough psram memory for rodata
+0x3c1055b8  E (%lu) %s: No enough psram memory for instructon
+0x3c1055ec  /IDF/components/hal/esp32s3/include/hal/cache_ll.
+0x3c105620  W (%lu) %s: Virtual address not enough for PSRAM, map as much as we can. %dMB is mappe
+0x3c10567c  ext_section_end >= ext_section_star
+0x3c1056a4  s_psram_ctx.regions_to_heap[PSRAM_MEM_32BIT_ALIGNED].vaddr_star
+0x3c1056e8  I (%lu) %s: Adding pool of %dK of PSRAM memory to heap allocato
+0x3c10572c  I (%lu) %s: Adding pool of %dK of PSRAM memory gap generated due to end address alignment of drom to the heap allocato
+0x3c1057a8  E (%lu) %s: External RAM could not be added to heap
+0x3c1057e0  E (%lu) %s: Failed to initialize PSRAM MSPI memory barrier
+0x3c105820  fd >= 0 && fd < 
+0x3c105834  //IDF/components/esp_driver_uart/src/uart_vfs.
+0x3c105864  /dev/uar
+0x3c105870  esp_vfs_register_fs("/dev/uart", &s_vfs_uart, ESP_VFS_FLAG_STATIC, NULL
+0x3c1058bc  /IDF/components/esp_driver_uart/src/uart_vfs.
+0x3c1058ec  c != NON
+0x3c1058f8  s_ctx[fd]->peek_char == NON
+0x3c105918  uar
+0x3c105920  E (%lu) %s: %s(%d): uart_num erro
+0x3c105944  E (%lu) %s: %s(%d): data bit erro
+0x3c105968  E (%lu) %s: %s(%d): stop bit erro
+0x3c10598c  E (%lu) %s: %s(%d): invalid src_cl
+0x3c1059b4  E (%lu) %s: %s(%d): baud rate unachievabl
+0x3c1059e0  E (%lu) %s: %s(%d): uart port not enabled, unable to get register value
+0x3c105a2c  E (%lu) %s: %s(%d): Invalid src_cl
+0x3c105a54  E (%lu) %s: %s(%d): uart driver erro
+0x3c105a7c  !(is_rs485_mode && disabled && uart_hal_get_intraw_mask(&(uart_context[uart_num].hal)) & UART_INTR_TX_DONE
+0x3c105ae8  //IDF/components/esp_driver_uart/src/uart.
+0x3c105b14  E (%lu) %s: rx_buffered_len erro
+0x3c105b38  /dev/secondar
+0x3c105b48  fd == USJ_LOCAL_F
+0x3c105b5c  //IDF/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.
+0x3c105ba4  s_ctx.peek_char == NON
+0x3c105bbc  /dev/uart/
+0x3c105bcc  strncmp(src_path, vfs->path_prefix, vfs->path_prefix_len) == 
+0x3c105c0c  //IDF/components/vfs/vfs.
+0x3c105c28  /dev/nul
+0x3c105c34  MAI
+0x3c105c3c  I (%lu) %s: Flight mode no rf task started
+0x3c105c6c  I (%lu) %s: System start..
+0x3c105c8c  wif
+0x3c105c94  wifi_ini
+0x3c105ca0  net8021
+0x3c105cac  phy_ini
+0x3c105cb8  esp_netif_handler
+0x3c105ccc  transpor
+0x3c105cd8  esp_cl
+0x3c105ce0  E (%lu) %s: NO PSRAM
+0x3c105cf8  I (%lu) %s: Boot mode : BLE OT
+0x3c105d1c  I (%lu) %s: Boot mode : USB AUDI
+0x3c105d40  I (%lu) %s: register apps..
+0x3c105d60  E (%lu) %s: I2C bus init failed: %
+0x3c105d88  I (%lu) %s: I2S init OK
+0x3c105da4  asset
+0x3c105dac  I (%lu) %s: Assets is ready
+0x3c105dcc  I (%lu) %s: Start tasks.
+0x3c105de8  I (%lu) %s: Boot finished.Hwm : %
+0x3c105e0c  I (%lu) %s: Cache align: %
+0x3c105e2c  I (%lu) %s: Psram cache size: %d KB
+0x3c105e54  I (%lu) %s: Used psram: %
+0x3c105e74  E (%lu) %s: Failed to rewind audio input
+0x3c105ea0  I (%lu) %s: Repeat
+0x3c105eb8  E (%lu) %s: Repeat error
+0x3c105edc  amrn
+0x3c105ee4  amrw
+0x3c105eec  fla
+0x3c105f00  E (%lu) %s: Failed to open music file
+0x3c105f28  E (%lu) %s: Not supported file format %s
+0x3c105f54  E (%lu) %s: Fail to open decoder , ret : %
+0x3c105f84  E (%lu) %s: Failed to prepare file
+0x3c105fac  W (%lu) %s: Parse id3v2 failed
+0x3c105fd0  E (%lu) %s: Invalid or truncated FLAC metadata
+0x3c106004  E (%lu) %s: Failed to seek audio input
+0x3c106030  basic_string::_M_creat
+0x3c106048  I (%lu) %s: Playing : %
+0x3c106064  E (%lu) %s: Init failed
+0x3c106080  E (%lu) %s: decoder init failed : %d
+0x3c1060a8  E (%lu) %s: Failed to read FLAC audio data
+0x3c1060d8  E (%lu) %s: FLAC EOF before STREAMINFO sample coun
+0x3c106110  W (%lu) %s: Audio outbuf realloc:%
+0x3c106138  E (%lu) %s: Fail to decode data, ret %
+0x3c106164  I (%lu) %s: Sample rate or channels exceed the rated values
+0x3c1061a4  E (%lu) %s: Decoder consumed beyond input: %u > %
+0x3c1061d8  E (%lu) %s: FLAC PCM exceeds STREAMINFO sample coun
+0x3c106210  E (%lu) %s: Decoder made no progres
+0x3c106238  task_da
+0x3c106244  I (%lu) %s: DAC task started
+0x3c106264  W (%lu) %s: DAC stop acknowledgement timed ou
+0x3c106294  basic_string: construction from null is not vali
+0x3c1062cc  FLA
+0x3c1062d8  ALA
+0x3c1062e0  OPU
+0x3c1062e8  VORBI
+0x3c1062f0  I (%lu) %s: Reconfig SampleRate:%d,Bps:%d,Chan:%
+0x3c106324  E (%lu) %s: I2S init failed: %
+0x3c106348  I (%lu) %s: Start CS43131..
+0x3c106368  E (%lu) %s: Create audio volume task faile
+0x3c106398  audio_volum
+0x3c1063a8  RIN
+0x3c1063b0  W (%lu) %s: ringbuffer is full, drop this packet
+0x3c1063e4  W (%lu) %s: ringbuffer overflowed, ready to decrease data! mode changed: RINGBUFFER_MODE_DROPPIN
+0x3c106448  E (%lu) %s: Failed to create ringbuffer access mute
+0x3c106480  E (%lu) %s: Failed to allocate ringbuffer or control struc
+0x3c1064c0  E (%lu) %s: Failed to create ringbuffer in PSRA
+0x3c1064f4  E (%lu) %s: Ringbuf create faile
+0x3c106518  start_i2s_write_tas
+0x3c106530  E (%lu) %s: %s, Semaphore create faile
+0x3c10655c  task_i2s_writ
+0x3c10656c  I (%lu) %s: PCM stream changed: discarded=%u generation=%l
+0x3c1065ac  I (%lu) %s: prefetch water level: %u byte
+0x3c1065d8  BLE
+0x3c1065e0  I (%lu) %s: MTU updated: %u for connection ID: %
+0x3c106614  E (%lu) %s: No TxCharacteristi
+0x3c106638  I (%lu) %s: Client connected, MAC address: %
+0x3c106668  408D4914-62A0-FDF2-726F-666636A9044
+0x3c106690  D914E6B6-509C-4803-9FB5-9454782478A
+0x3c1066b8  C02E69C2-E503-43F8-A74D-B95C1F5AF08
+0x3c1066e0  I (%lu) %s: Init complete
+0x3c1066fc  0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777879808182838485868788899091929394959697989
+0x3c1067c8  task_bl
+0x3c1067d4  I (%lu) %s: Task started
+0x3c1067f0  I (%lu) %s: Task is running
+0x3c106810  basic_string::replac
+0x3c106828  %s: __pos (which is %zu) > this->size() (which is %zu
+0x3c106860  basic_string::_M_replac
+0x3c106880  basic_string::appen
+0x3c106898  .jp
+0x3c1068a0  .mjpe
+0x3c1068a8  I (%lu) %s: File save error : %s
+0x3c1068cc  I (%lu) %s: File trans Finished. Lost pac: %
+0x3c1068fc  I (%lu) %s: File trans error : PAC_SAVE_ERROR
+0x3c10692c  I (%lu) %s: Pac :%u Bad mar
+0x3c10694c  I (%lu) %s: Verify MD5
+0x3c106968  E (%lu) %s: Invalid MD5 string from phone
+0x3c106994  I (%lu) %s: Ota trans error : PAC_SAVE_ERROR
+0x3c1069c4  W (%lu) %s: No ack packs
+0x3c1069e0  I (%lu) %s: Transfer start, size:%u, MD5: %
+0x3c106a10  I (%lu) %s: Firmware transfer start, size:%u, MD5: %
+0x3c106a48  I (%lu) %s: %s transfer start, size:%
+0x3c106a70  I (%lu) %s: File transfer start
+0x3c106a94  W (%lu) %s: Reply ack, need : %u/%u
+0x3c106abc  I (%lu) %s: Sync time: %
+0x3c106ad8  I (%lu) %s: Change mjpeg repeat mode singl
+0x3c106b08  I (%lu) %s: Change mjpeg repeat mode lis
+0x3c106b34  I (%lu) %s: Change mjpeg repeat mode rando
+0x3c106b64  I (%lu) %s: Change pic repeat mode singl
+0x3c106b90  I (%lu) %s: Change pic repeat mode single aut
+0x3c106bc0  I (%lu) %s: Change pic repeat mode rando
+0x3c106bec  I (%lu) %s: Change pic repeat mode random aut
+0x3c106c1c  I (%lu) %s: Change mode to %
+0x3c106c3c  W (%lu) %s: Wrong mode numbe
+0x3c106c5c  I (%lu) %s: Prev ite
+0x3c106c74  I (%lu) %s: Next ite
+0x3c106c8c  I (%lu) %s: Set fav mode: %
+0x3c106cac  W (%lu) %s: Wrong fav numbe
+0x3c106ccc  I (%lu) %s: File transfer terminate
+0x3c106cf4  I (%lu) %s: Created /mjpeg directory
+0x3c106d1c  I (%lu) %s: Client connecte
+0x3c106d40  I (%lu) %s: BOOT_FINISHE
+0x3c106d5c  task_lvg
+0x3c106d68  cannot create std::deque larger than max_size(
+0x3c106d98  task_ff
+0x3c106dac  I (%lu) %s: Playlist search finished:%
+0x3c106dd8  E (%lu) %s: Playlist search failed:%
+0x3c106e00  .mp
+0x3c106e08  .fla
+0x3c106e10  E (%lu) %s: Failed to listing folder :%s
+0x3c106e48  /tx
+0x3c106e50  %s/%s.sa
+0x3c106e5c  W (%lu) %s: Error search target
+0x3c106e80  I (%lu) %s: File search start in : %
+0x3c106ea8  I (%lu) %s: File search finished, found :%d file
+0x3c106edc  I (%lu) %s: File search failed, error :%
+0x3c106f08  E (%lu) %s: No playlist file :%
+0x3c106f2c  W (%lu) %s: Playlist file is empty: %
+0x3c106f54  E (%lu) %s: Failed to allocate PSRAM buffer for %
+0x3c106f88  /musi
+0x3c106f90  /playlis
+0x3c106f9c  E (%lu) %s: Failed to create playlist di
+0x3c106fc8  I (%lu) %s: Created /playlist directory
+0x3c106ff4  /playlist/root.np
+0x3c107008  E (%lu) %s: Failed to create root.np
+0x3c107030  /playlist
+0x3c10703c  .np
+0x3c107044  I (%lu) %s: Find list :%
+0x3c107060  E (%lu) %s: Failed to create %
+0x3c107084  /ns
+0x3c10708c  /mjpe
+0x3c107094  /pi
+0x3c10709c  I2C_BU
+0x3c1070a4  E (%lu) %s: Create I2C bus %d mutex faile
+0x3c1070d0  I (%lu) %s: Initialize I2C bus %
+0x3c1070f4  E (%lu) %s: I2C bus %d init failed: %
+0x3c10711c  I (%lu) %s: Scanning I2C bus %d..
+0x3c107140  I (%lu) %s: Bus %d found device at 0x%02
+0x3c10716c  I (%lu) %s: I2C bus %d scan complete
+0x3c107194  basic_string::subst
+0x3c1071ac  I (%lu) %s: Create directory
+0x3c1071cc  %s/%
+0x3c1071d4  E (%lu) %s: Failed to load file
+0x3c1071f8  E (%lu) %s: File is too large : %
+0x3c10721c  E (%lu) %s: Failed to create save file
+0x3c107248  I (%lu) %s: File saved,Wrote %d bytes
+0x3c107270  E (%lu) %s: Failed to write card
+0x3c107294  /sdcar
+0x3c10729c  E (%lu) %s: Card Mount Failed
+0x3c1072bc  E (%lu) %s: No TF card attached
+0x3c1072e0  TF Card :
+0x3c1072ec  MMC
+0x3c1072f4  SDSC
+0x3c1072fc  SDHC
+0x3c107304  UNKNOWN
+0x3c107310  I (%lu) %s: %s%lluM
+0x3c10732c  E (%lu) %s: Mjpeg repeat error
+0x3c107350  I (%lu) %s: Mjpeg finished,result:%
+0x3c107378  W (%lu) %s: Ignore invalid trailing MJPEG frame and finish normall
+0x3c1073c0  /fonts/%s_EXT_%u.bi
+0x3c1073d8  /fonts/%s_%u.bi
+0x3c1073ec  I (%lu) %s: Load font : %s
+0x3c10740c  E (%lu) %s: Font file not found: %
+0x3c107434  I (%lu) %s: Extra Font loaded
+0x3c107454  W (%lu) %s: Failed to load font file on tf card
+0x3c107488  I (%lu) %s: Extra Font loaded on flash
+0x3c1074b4  E (%lu) %s: Failed to open mjpeg file:%s
+0x3c1074e0  I (%lu) %s: Play: %
+0x3c1074f8  I (%lu) %s: Show ram jpg : %u byte
+0x3c107520  I (%lu) %s: Show: %
+0x3c107538  E (%lu) %s: Failed to decode jpeg file:%s,err:%
+0x3c10756c  E (%lu) %s: Failed to decode jpeg ram,err:%
+0x3c10759c  I (%lu) %s: Skip decode cover jpe
+0x3c1075c0  task_i
+0x3c1075c8  I (%lu) %s: IO task started
+0x3c1075e8  I (%lu) %s: Created /pic directory
+0x3c107610  USB_MG
+0x3c107618  I (%lu) %s: USB exited UAC mod
+0x3c10763c  I (%lu) %s: USB exited UVC mod
+0x3c107660  N7_ESP32S3_CS4313
+0x3c107674  N7 Worksho
+0x3c107680  ESP USB DEVIC
+0x3c107690  W (%lu) %s: MSC mode is not allowe
+0x3c1076b8  W (%lu) %s: HID mode is not allowe
+0x3c1076e0  I (%lu) %s: USB started in UAC mod
+0x3c107708  %.12s-U%08lX-%
+0x3c10771c  W (%lu) %s: UVC mode is not allowe
+0x3c107744  E (%lu) %s: Failed to start USB mode %
+0x3c107770  I (%lu) %s: CURRENT FIRMWARE: VALI
+0x3c107798  I (%lu) %s: CURRENT FIRMWARE: PENDING_VERIF
+0x3c1077c8  I (%lu) %s: CURRENT FIRMWARE: INVALI
+0x3c1077f0  I (%lu) %s: CURRENT FIRMWARE: ABORTE
+0x3c107818  I (%lu) %s: FIRMWARE SET VALID
+0x3c10783c  E (%lu) %s: Firmware oversized
+0x3c107860  I (%lu) %s: Update start, size :%
+0x3c107884  W (%lu) %s: Running partition is not onfigured
+0x3c1078b8  I (%lu) %s: Running partition 0x%08
+0x3c1078e0  update_partition != NUL
+0x3c1078fc  int psram_ota(uint8_t*, size_t
+0x3c10791c  /./main/mydriver/ota/my_ota.cp
+0x3c10793c  I (%lu) %s: Target partition 0x%08
+0x3c107964  E (%lu) %s: esp_ota_begin failed: %
+0x3c10798c  E (%lu) %s: Write failed at offset %u. Error #: %
+0x3c1079c0  I (%lu) %s: Write complete. Total written: %u byte
+0x3c1079f8  E (%lu) %s: esp_ota_end failed: %
+0x3c107a1c  E (%lu) %s: set boot partition failed: %
+0x3c107a48  I (%lu) %s: Update successfully
+0x3c107a6c  W (%lu) %s: MD5 not supported in current config
+0x3c107aa0  W (%lu) %s: Mbedtls_md failed: %
+0x3c107ac4  I (%lu) %s: MD5 Match
+0x3c107adc  W (%lu) %s: MD5 Mismatch
+0x3c107af8  CO530
+0x3c107b00  E (%lu) %s: Draw bitmap failed: %
+0x3c107b24  I (%lu) %s: Initialize SPI bu
+0x3c107b44  E (%lu) %s: Failed to init spi bus: %
+0x3c107b6c  I (%lu) %s: Install panel I
+0x3c107b8c  E (%lu) %s: Failed to create panel IO: %
+0x3c107bb8  I (%lu) %s: INIT PANEL O
+0x3c107bd4  I (%lu) %s: INIT PANEL FAI
+0x3c107bf4  E (%lu) %s: LVGL disp_draw_buf_init malloc faile
+0x3c107c28  TOUC
+0x3c107c30  I (%lu) %s: Initialize touch controlle
+0x3c107c5c  GODVISIO
+0x3c107c68  c00
+0x3c107c70  c00
+0x3c107c78  c00
+0x3c107c80  c02
+0x3c107c88  c01
+0x3c107c90  c01
+0x3c107c98  c01
+0x3c107ca0  c02
+0x3c107cac  c00
+0x3c107cb4  c01
+0x3c107cbc  c01
+0x3c107cc4  c02
+0x3c107ccc  devnam
+0x3c107cd4  ACTKE
+0x3c107cdc  c00
+0x3c107ce4  c00
+0x3c107cec  c00
+0x3c107cf4  c01
+0x3c107cfc  c01
+0x3c107d04  c01
+0x3c107d0c  c01
+0x3c107d14  c02
+0x3c107d1c  c02
+0x3c107d24  c02
+0x3c107d2c  c02
+0x3c107d34  sin
+0x3c107d3c  asr
+0x3c107d48  a2d
+0x3c107d50  codexhos
+0x3c107d5c  them
+0x3c107d64  codexu
+0x3c107d78  IHD
+0x3c107d80  GIF87
+0x3c107d88  GIF89
+0x3c107d90  XIN
+0x3c107d9c  TIT
+0x3c107da4  TPE
+0x3c107dac  TAL
+0x3c107db4  API
+0x3c107dbc  I (%lu) %s: Cover size error, %02X %02
+0x3c107de8  TITLE
+0x3c107df0  ARTIST
+0x3c107df8  fLa
+0x3c107e00  FLAC_MET
+0x3c107e0c  W (%lu) %s: Skip oversized cover: %u byte
+0x3c107e38  JPE
+0x3c107e40  I (%lu) %s: Scale %u->%u
+0x3c107e5c  I (%lu) %s: Cut %u->%u
+0x3c107e78  E (%lu) %s: Failed to open jpeg file
+0x3c107ea0  E (%lu) %s: Failed to decode jpeg file,errid:%d
+0x3c107ed4  I (%lu) %s: Decode jpeg from ram,size :%
+0x3c107f00  MJPEG_PLAYE
+0x3c107f10  W (%lu) %s: mjpeg psram frame index overflow, disable cach
+0x3c107f50  FAKE POD NAN
+0x3c107f60  E (%lu) %s: partition not found: label=%s subtype=0x%02
+0x3c107f9c  E (%lu) %s: mmap manifest failed: %
+0x3c107fc4  ASS
+0x3c107fcc  E (%lu) %s: bad magi
+0x3c107fe4  E (%lu) %s: hdr_size mismatch: %u != %
+0x3c108010  E (%lu) %s: manifest crc mismatch: calc=%08x saved=%08
+0x3c10804c  I (%lu) %s: assets init ok: entries=%u next_free=0x%x part_size=0x%
+0x3c108094  E (%lu) %s: entry out of range: %
+0x3c1080b8  E (%lu) %s: assets oversize!: %u / %u
+0x3c1080e0  E (%lu) %s: partition read failed @%u: %
+0x3c10810c  E (%lu) %s: crc mismatch for %s: calc=%08x saved=%08
+0x3c108148  E (%lu) %s: Wrong resource i
+0x3c108168  E (%lu) %s: Flash assets is not ready
+0x3c108190  I (%lu) %s: Use assets on flas
+0x3c1081b4  E (%lu) %s: Load assets on flash failed. %
+0x3c1081e4  W (%lu) %s: Load assets on flash failed: %d, try external
+0x3c108220  E (%lu) %s: External storage is not ready
+0x3c10824c  I (%lu) %s: Use assets on tf car
+0x3c108270  E (%lu) %s: Load assets on tf card failed: %
+0x3c1082a0  E (%lu) %s: Tf card is not ready
+0x3c1082c4  W (%lu) %s: Load assets on tf card failed: %
+0x3c1082f4  E (%lu) %s: Load assets on flash failed: %
+0x3c108324  ext_fon
+0x3c108330  /font
+0x3c108338  SYHT_BOLD_16.bi
+0x3c10834c  SYHT_BOLD_24.bi
+0x3c108360  SYHT_BOLD_36.bi
+0x3c108374  gear3
+0x3c10837c  /night
+0x3c108384  gear36.bi
+0x3c108390  gear1
+0x3c108398  gear12.bi
+0x3c1083a4  alar
+0x3c1083ac  alarm.mp
+0x3c1083b8  disk_mas
+0x3c1083c4  DISK_MASK_240.bi
+0x3c1083d8  DISK_MASK_256.bi
+0x3c1083ec  red_dis
+0x3c1083f8  RED_DISK_200.bi
+0x3c10840c  clock_fli
+0x3c108418  /clockb
+0x3c108424  CLOCK_FLIP_144.bi
+0x3c108438  clock_nixi
+0x3c108444  CLOCK_NIXIE_128.bi
+0x3c108458  cyrene_wal
+0x3c108464  cyrene_360_walk.cp
+0x3c108478  codex_flip_
+0x3c108488  codex_flip_0.cp
+0x3c10849c  codex_flip_
+0x3c1084ac  codex_flip_1.cp
+0x3c1084c0  codex_flip_
+0x3c1084d0  codex_flip_2.cp
+0x3c1084e4  codex_flip_
+0x3c1084f4  codex_flip_3.cp
+0x3c108508  codex_flip_
+0x3c108518  codex_flip_4.cp
+0x3c10852c  codex_steins_gat
+0x3c108540  codex_steins_gate.cp
+0x3c108558  codex_steins_gate_badg
+0x3c108570  codex_steins_gate_badge.cp
+0x3c10858c  SYHT_BOL
+0x3c108598  SYH
+0x3c1085a0  SYST_BOL
+0x3c1085ac  CUSTOM_FON
+0x3c1085b8  %016ll
+0x3c1085c0  %02x%02x%02x00000
+0x3c1085d4  %02x%02x%02x%02x%02x%02
+0x3c1085f0  I (%lu) %s: Setup UI..
+0x3c108630  #00FF7F %s# %
+0x3c108640  #00FF7F %s
+0x3c108650  #FFD700 %s# %
+0x3c108660  #FFD700 %s
+0x3c108670  #FF4500 %s# %
+0x3c108680  #FF4500 %s
+0x3c108690  %s %
+0x3c108698  WRONG APP I
+0x3c1086a8  WRONG STRING INDEX
+0x3c1086bc  unknown er
+0x3c1086c8  No wifi.tx
+0x3c1086d4  Put in TF root
+0x3c1086e4  1st line: SSI
+0x3c1086f3  2nd line: PW
+0x3c108704  No SSID in wifi.tx
+0x3c108718  1st line: SSI
+0x3c108727  2nd line: PW
+0x3c108738  WiFi connect faile
+0x3c10874c  SSID or password wron
+0x3c108797  'wifi.txt
+0x3c1087ba  Wif
+0x3c1087ed  Wif
+0x3c10880a  Wif
+0x3c108835  Wif
+0x3c108858  Update buffer allocation faile
+0x3c108878  Firmware file erro
+0x3c10888c  Unable to start updat
+0x3c1088a4  Update write faile
+0x3c1088b8  Update not complete
+0x3c1088d0  System partition setup faile
+0x3c1088f0  Request timed ou
+0x3c108904  Update server not foun
+0x3c10891c  Cannot resolve server addres
+0x3c10893c  Cannot connect to serve
+0x3c108958  No content from serve
+0x3c108970  Unknown error occurre
+0x3c108988  No network connectio
+0x3c1089a0  Server returned erro
+0x3c1089b8  Data format erro
+0x3c1089cc  No download lin
+0x3c1089e0  Invalid version numbe
+0x3c1089f8  New version availabl
+0x3c108a10  Already up to dat
+0x3c108a24  Insufficient buffe
+0x3c108a38  Download faile
+0x3c108a48  Invalid content lengt
+0x3c108c28  Malloc heap faile
+0x3c108c3c  Open file faile
+0x3c108c50  Save file faile
+0x3c108c64  Target ptr wron
+0x3c108c78  Encrypt file faile
+0x3c108c8c  Wrong file extentio
+0x3c108ca4  File oversize
+0x3c108d44  BOO
+0x3c108d4c   BOO
+0x3c108d60  Clock Wears Prad
+0x3c108d77  Prad
+0x3c108d8b   TIME
+0x3c108dac  Kind of Blu
+0x3c108dcf   BLUEAUDI
+0x3c108df4  Shape of Soun
+0x3c108e17   SPECTRU
+0x3c108e3c  Some Like It Ho
+0x3c108e63   AIDA6
+0x3c108e6f   AID
+0x3c108e80  Cinema Paradiso, Ultrawid
+0x3c108ebb   MJPE
+0x3c108ec7   MJPE
+0x3c108ed8  Mement
+0x3c108ef3   PI
+0x3c108f10  Weathering With Yo
+0x3c108f37   WEATHE
+0x3c108f58  The NeverEnding Stor
+0x3c108f87   READE
+0x3c108fa8  Plug in, boot up. Moo
+0x3c108fe7   USB_HU
+0x3c108ff3   USB HU
+0x3c109000  Your pocket jukebo
+0x3c10902f   MUSI
+0x3c109050  The Unbearable Weight of 
+0x3c109087   G_METE
+0x3c1090a0  As You Wis
+0x3c1090bf   SETTIN
+0x3c1090d8  Howl's Moving Storag
+0x3c10910b   USB MS
+0x3c109117   US
+0x3c109128  OTA'd today
+0x3c10914f   OT
+0x3c109154  The Host's Speec
+0x3c10917b   UA
+0x3c109180  DOT
+0x3c109198  Overwatc
+0x3c1091b4   DOT
+0x3c1091d0  In the Mood for 8-bi
+0x3c1091fb   FAM
+0x3c109207   NS
+0x3c10921c  Genius, Ratione
+0x3c10924b   CODE GOTCH
+0x3c10927c  Music You Can Se
+0x3c1092a7   MIDI VISUALAZATIO
+0x3c1092bf   MID
+0x3c1092d0  time.windows.co
+0x3c1092e4  pool.ntp.or
+0x3c1092f4  ntp.aliyun.co
+0x3c109304  cn.pool.ntp.or
+0x3c109314  Englis
+0x3c10932c  WIF
+0x3c109346  WIF
+0x3c10935a  WIF
+0x3c109372  My-A
+0x3c109417  [pic
+0x3c10942e  MJPE
+0x3c109442  MJPE
+0x3c109471  [mjpeg
+0x3c1094cb  [music
+0x3c1094f6  MJPE
+0x3c109525  [aida64
+0x3c10957f  [txt
+0x3c109604  WIF
+0x3c109630  API KE
+0x3c1096b8  Wif
+0x3c1096cc  WIF
+0x3c109704  WIF
+0x3c109736  WIF
+0x3c1097cf   :%
+0x3c109836  WIF
+0x3c10995e  : #d0c0c0 %s
+0x3c109972  : #d0c0c0 %s
+0x3c109986  : #d0c0c0
+0x3c1099a2  # #00AEEC
+0x3c109a7c  wif
+0x3c109aac  wif
+0x3c109b48  WIF
+0x3c109d80  WIF
+0x3c109f53  16Bit 44.1k/48kH
+0x3c10a18f  :%d.%d.%
+0x3c10a384  FLA
+0x3c10a3a9  [music
+0x3c10a4c8  MJPE
+0x3c10a564  (0-1000
+0x3c10a5e2   %s
+0x3c10a63c  IPv
+0x3c10a655   (1-65535
+0x3c10a72c   (UTC%c%02d:%02d
+0x3c10a7a6  RTC
+0x3c10a7e2   (2000-2099
+0x3c10a8c8  #00CC65 %s
+0x3c10a8d8  #ff0000 %s
+0x3c10a8f4  CS4313
+0x3c10a8fc  E (%lu) %s: I2c bus is not ready
+0x3c10a920  E (%lu) %s: Device addr : %02x is not found
+0x3c10a950  I (%lu) %s: Found device addr : %02x
+0x3c10a978  E (%lu) %s: I2c dev error
+0x3c10a994  E (%lu) %s: Calc mclk failed
+0x3c10a9b4  E (%lu) %s: Set pll failed
+0x3c10a9d4  E (%lu) %s: Pll is not ready
+0x3c10a9f4  I (%lu) %s: Init finished
+0x3c10aa10  I (%lu) %s: Reconfig PLL to %u FAILED
+0x3c10aa38  I (%lu) %s: Reconfig PLL to %u OK
+0x3c10aa5c  I (%lu) %s: Sample rate changed to %
+0x3c10aa84  I (%lu) %s: Enter uac mod
+0x3c10aaa0  E (%lu) %s: UAC device init failed: %
+0x3c10aac8  bat_adc_read_m
+0x3c10aad8  BAT
+0x3c10aae0  E (%lu) %s: %s(%d): io_to_channe
+0x3c10ab04  E (%lu) %s: %s(%d): oneshot_rea
+0x3c10ab28  E (%lu) %s: %s(%d): raw_to_voltag
+0x3c10ab4c  E (%lu) %s: new ADC unit failed: %
+0x3c10ab74  E (%lu) %s: config ADC channel failed: %
+0x3c10aba8  FAMI PLAYE
+0x3c10abb4  SELECT A NSF FIL
+0x3c10abc8  VRC
+0x3c10abd3    NSF PLAYLIS
+0x3c10abe4  Failed to create player tas
+0x3c10ac14  Put .nsf files in /ns
+0x3c10ac34  W (%lu) %s: fami bar pressure: recycled=%u dropped=%
+0x3c10ac6c  LOADING NSF..
+0x3c10ac7c  TRACK %02u/%02u   %02u:%02
+0x3c10ac98  NSF LOAD ERRO
+0x3c10aca8  NSF file load faile
+0x3c10accc  %u:%02
+0x3c10acd8  0:0
+0x3c10ace0  nocover.jp
+0x3c10acec  W (%lu) %s: Miss %s/nocover.jpg
+0x3c10ad10  roo
+0x3c10ad18  %s%s/%
+0x3c10ad20  %s/%s.np
+0x3c10ad2c  #909090 %uHz  %s  %u-Bit 
+0x3c10ad4c  %u%
+0x3c10ad54  SERVICE MOD
+0x3c10ad64  %s%
+0x3c10ad6c  %s%s
+0x3c10ad80  FreeSRAM : %u K
+0x3c10ad95  FreePSRAM(H) : %u K
+0x3c10adad  CachedPSRAM : %u K
+0x3c10adc5  Voltage : %d m
+0x3c10add8  H%02XF%d.%d.%
+0x3c10ae1c  %d,%
+0x3c10ae2c  %+03d:%02
+0x3c10ae3c  %02d  %
+0x3c10ae48  %d / %
+0x3c10ae50  %s/%s.tx
+0x3c10ae60  I (%lu) %s: TEXT_READ_FILE_EN
+0x3c10ae80  I (%lu) %s: TEXT_READ_NO_READING_FIL
+0x3c10aea8  I (%lu) %s: TEXT_READ_READ_ERRO
+0x3c10aecc  I (%lu) %s: TEXT_READ_FILE_NOT_READ
+0x3c10aef4  I (%lu) %s: TEXT_READ_NO_TEX
+0x3c10af14  I (%lu) %s: TEXT_READ_FILE_BEGI
+0x3c10af38  %d.%02d%
+0x3c10af44  #e74f0e %s
+0x3c10af53  fonts/%s_%u.bi
+0x3c10af68  44D62
+0x3c10af70  #%s %u bit %u hz
+0x3c10af84  uacbg.mjpe
+0x3c10af90  uacbg.jp
+0x3c10af9c  BOOTING INT
+0x3c10afa9  #A8BFAE USB MSC
+0x3c10afbc  BOOTING INT
+0x3c10afc9  #A7BACB USB AUDIO
+0x3c10afdc  BOOTING INT
+0x3c10afe9  #CAB69B OTA
+0x3c10aff8  BOOTING INT
+0x3c10b005  #B8ADCA A2DP SINK
+0x3c10b018  %s/boot.mjpe
+0x3c10b028  No WIFI connectio
+0x3c10b03c  WIFI connecting..
+0x3c10b050  No WIFI configuratio
+0x3c10b068  Connect to 'My-Ap
+0x3c10b07b  and set up networ
+0x3c10b090  No Font Fil
+0x3c10b0a0  Host IP not se
+0x3c10b0b0  Set it in settings pag
+0x3c10b0c8   or browse at:
+0x3c10b0dc  No image file
+0x3c10b0ec  Please copy JPG file
+0x3c10b102  to [pic] directory on TF car
+0x3c10b120  No MJPEG file
+0x3c10b130  Please copy MJPEG file
+0x3c10b148  to [mjpeg] directory on TF car
+0x3c10b168  No music file
+0x3c10b178  Please copy MP3 file
+0x3c10b18e  to [music] directory on TF car
+0x3c10b1b0  No bg file
+0x3c10b1bc  Please copy MJPEG file
+0x3c10b1d4  to [aida64] directory on TF car
+0x3c10b1f8  No txt file
+0x3c10b208  Please copy TXT file
+0x3c10b21e  to [txt] directory on TF car
+0x3c10b23c  Searching for files..
+0x3c10b254  Settings successfu
+0x3c10b268  Settings faile
+0x3c10b278  All settings have been cleared
+0x3c10b298  preparing to restart the device..
+0x3c10b2bc  Preparing to restart the device to usb msc..
+0x3c10b2ec  WIFI information cleare
+0x3c10b308  Incorrect IP addres
+0x3c10b320  Incorrect API KE
+0x3c10b334  City code wron
+0x3c10b344  Preparing to restart device..
+0x3c10b364  Preparing to restart device..
+0x3c10b383  CDC port need power off and o
+0x3c10b3a4  System mute
+0x3c10b3b4  System unmute
+0x3c10b3c4  Wifi connection successfu
+0x3c10b3e0  WIFI settings have been cleared
+0x3c10b401  preparing to restart in AP mod
+0x3c10b424  Starting WIFI scan..
+0x3c10b43a  DO NOT do any operation
+0x3c10b454  WIFI scan in progress..
+0x3c10b46d  DO NOT do any operation
+0x3c10b488  Start wifi set by file..
+0x3c10b4a2  DO NOT do any operation
+0x3c10b4bc  WIfi config ok.
+0x3c10b4cd  preparing to restar
+0x3c10b4e4  WIfi config failed.
+0x3c10b4f9  rrcode :%
+0x3c10b504  Wifi config in progress..
+0x3c10b51f  DO NOT do any operation
+0x3c10b538  Now in flight mod
+0x3c10b54b  Please reboot to AP mod
+0x3c10b564  Clear WIFI inf
+0x3c10b574  Signal tes
+0x3c10b580  Result
+0x3c10b588  BT Audi
+0x3c10b594  Saved devic
+0x3c10b5a4  Device sca
+0x3c10b5b0  Set wifi by fil
+0x3c10b5c4  CONNEC
+0x3c10b5cc  SYSTE
+0x3c10b5d4  LANGUAG
+0x3c10b5e0  ABOU
+0x3c10b5e8  Local I
+0x3c10b5f4  CarBo
+0x3c10b5fc  Host I
+0x3c10b604  Audi
+0x3c10b60c  Mut
+0x3c10b614  Volum
+0x3c10b61c  Displa
+0x3c10b624  RGB Brightnes
+0x3c10b634  HID Inpu
+0x3c10b640  Othe
+0x3c10b648  Reboo
+0x3c10b650  Factory rese
+0x3c10b660  Model: %
+0x3c10b66a  Version: %
+0x3c10b676  Design: #d0c0c0 n7.lab@outlook.com# #00AEEC
+0x3c10b6a8  Languag
+0x3c10b6b4  Time setting
+0x3c10b6c4  Offse
+0x3c10b6cc  About this devic
+0x3c10b6e0  User's Manua
+0x3c10b6f0  Statu
+0x3c10b6f8  App erro
+0x3c10b704  Wrong comman
+0x3c10b714  Wrong paramete
+0x3c10b724  City name too shor
+0x3c10b738  Saving city name failed,
+0x3c10b752  possibly due to incorrect city nam
+0x3c10b778  WiFi connection failed
+0x3c10b790   Please check your password and try again
+0x3c10b7bc  WiFi connection successful
+0x3c10b7d8   device will be restarted soon
+0x3c10b7f8  Rotate scree
+0x3c10b808  Operation too fast,please wait..
+0x3c10b82c  Currently in Bluetooth mode
+0x3c10b849  this function cannot be used
+0x3c10b868  Reboot to..
+0x3c10b878  WIFI mod
+0x3c10b884  Bluetooth mod
+0x3c10b894  Flight mod
+0x3c10b8a0  Device boot mode changed
+0x3c10b8ba  device will be restarted soon
+0x3c10b8dc  BT audio codec changed
+0x3c10b8f4  device will be restarted soon
+0x3c10b914  Auto load ap
+0x3c10b924  Reboot to MS
+0x3c10b934  Timer them
+0x3c10b940  Dark mod
+0x3c10b94c  Flip effec
+0x3c10b958  Non
+0x3c10b960  Fad
+0x3c10b968  Slid
+0x3c10b970  External Fon
+0x3c10b980  External font changed
+0x3c10b997  reloading..
+0x3c10b9a4  Change O
+0x3c10b9b0  Change Faile
+0x3c10b9c0  Korea char suppor
+0x3c10b9d4  SSans
+0x3c10b9dc  SSan
+0x3c10b9e4  SHanSeri
+0x3c10b9f0  Custo
+0x3c10b9f8  Defaul
+0x3c10ba00  Travele
+0x3c10ba0c  Orony
+0x3c10ba14  Cyren
+0x3c10ba1c  Fli
+0x3c10ba24  Nixi
+0x3c10ba2c  Default time
+0x3c10ba3c  Vibrate During Countdow
+0x3c10ba58  File open faile
+0x3c10ba6c  File
+0x3c10ba74  Bluetoot
+0x3c10ba80  Bluetooth Sink Audi
+0x3c10ba98  Bluetooth Source Audi
+0x3c10bab0  Clear BT A2DP pai
+0x3c10bac4  Clear BLE HID pai
+0x3c10bad8  Clearing pair info..
+0x3c10baee  Shut down device after completion
+0x3c10bb14  Engineering mod
+0x3c10bb28  Engineering mode is only for screen testing.
+0x3c10bb56  To exit, simply turn the device off and on again
+0x3c10bb88  Entering engineering mode..
+0x3c10bba5  Engineering mode is used only for testing
+0x3c10bbd0  To exit, simply turn the device off and on again
+0x3c10bc04  Recording device pose..
+0x3c10bc1d  Please keep stil
+0x3c10bc30  Only support 16Bi
+0x3c10bc45  44.1k/48k Hz musi
+0x3c10bc58  Low batt
+0x3c10bc64  Booting..
+0x3c10bc6f  Tf card init faile
+0x3c10bc83  Some app may not run properly
+0x3c10bca4  Reboot to update mode..
+0x3c10bcc0  Entering update mode..
+0x3c10bcd8  Quit ota mod
+0x3c10bce6  Reboot soo
+0x3c10bcf4  Reboot to ota mod
+0x3c10bd08  Check updat
+0x3c10bd18  Check slave updat
+0x3c10bd2c  Waiting for connection..
+0x3c10bd46  Long press to exi
+0x3c10bd5c  QUIT OT
+0x3c10bd68  Connecte
+0x3c10bd74  Receiving..
+0x3c10bd84  Receive firmware Failed
+0x3c10bda0  Verifying..
+0x3c10bdb0  Verify Failed
+0x3c10bdc0  Writing to flash..
+0x3c10bdd4  DO NOT power of
+0x3c10bde8  Writie to flash Failed
+0x3c10be00  Finished
+0x3c10be0a  Reboot soo
+0x3c10be18  OTA Failed
+0x3c10be24  File save
+0x3c10be30  File save failed
+0x3c10be44  firmwar
+0x3c10be50  Found new ver:%d.%d.%
+0x3c10be67  Update now
+0x3c10be74  Checking update..
+0x3c10be88  Current is latest version
+0x3c10bea4  Disconnecte
+0x3c10beb4  Suspend
+0x3c10bec0  Suspend
+0x3c10becc  Reconnecte
+0x3c10bed8  Starte
+0x3c10bee0  Stoppe
+0x3c10bee8  Start faile
+0x3c10bef8  No car
+0x3c10bf00  Do not eject card
+0x3c10bf13  Power off after finishe
+0x3c10bf2c  UAC Mod
+0x3c10bf38  Quit UAC mod
+0x3c10bf46  Reboot soo
+0x3c10bf54  USB not connected. Please flip the USB plug and try again
+0x3c10bf90  Reboot to UAC mode..
+0x3c10bfa8  Update playlis
+0x3c10bfb8  Scanning music file..
+0x3c10bfd0  Please copy music file
+0x3c10bfe8  to [music] directory on TF car
+0x3c10c008  Music file load error
+0x3c10c020  I2s is not ready
+0x3c10c034  Decoder prepare failed
+0x3c10c04c  Decode failed, next track after 5 sec
+0x3c10c074  Max Volume D
+0x3c10c084  Min Volume D
+0x3c10c094  Imu control musi
+0x3c10c0b0  Loop 
+0x3c10c0b8  Loop Lis
+0x3c10c0c4  Rando
+0x3c10c0cc  Seq 
+0x3c10c0d4  Seq slid
+0x3c10c0e0  Rand 
+0x3c10c0e8  Rand slid
+0x3c10c0f4  Decode erro
+0x3c10c104  MJPEG oversize
+0x3c10c114  Repeat Mod
+0x3c10c120  Slide interval(s
+0x3c10c134  RGB Colo
+0x3c10c144  Longpres
+0x3c10c14e  to chang
+0x3c10c15c  Longpres
+0x3c10c166  to chang
+0x3c10c174  Longpres
+0x3c10c17e  to chang
+0x3c10c188  Out of range(0-1000
+0x3c10c1a0  Cut off current se
+0x3c10c1b4  Connecting..
+0x3c10c1c4  Disconnecting..
+0x3c10c1d8  Please reboot device
+0x3c10c1ee   to bt mod
+0x3c10c1fc  Please search %s and connec
+0x3c10c21c  Gimba
+0x3c10c224  Pitch axi
+0x3c10c230  Yaw axi
+0x3c10c23c  Save zer
+0x3c10c248  MEN
+0x3c10c250  Host IP:por
+0x3c10c260  Invalid IPv4 address or port (1-65535
+0x3c10c288  Theme colo
+0x3c10c29c  VALU
+0x3c10c2a4  Turn knob / long pres
+0x3c10c2bc  Restart to appl
+0x3c10c2d0  Long press to switc
+0x3c10c2e8  Set date and tim
+0x3c10c2fc  Yea
+0x3c10c304  Mont
+0x3c10c310  Hou
+0x3c10c318  Minut
+0x3c10c320  Secon
+0x3c10c328  Save tim
+0x3c10c334  Local time (UTC%c%02d:%02d
+0x3c10c350  Adjust, then sav
+0x3c10c364  Reading current time..
+0x3c10c37c  Saving time..
+0x3c10c38c  Time update
+0x3c10c39c  Time updated; RTC write faile
+0x3c10c3bb  Using software cloc
+0x3c10c3d0  Date out of range (2000-2099
+0x3c10c3f0  Operation failed; try agai
+0x3c10c410  CLOS
+0x3c10c418  APPLICATION
+0x3c10c428  EXCL. MODE
+0x3c10c434  Restart the device
+0x3c10c448  Restore default settings and restart
+0x3c10c470  Switch startup mode and restart
+0x3c10c494  Clock styl
+0x3c10c4a0  Theme styl
+0x3c10c4b0  I (%lu) %s: task started
+0x3c10c4cc  E (%lu) %s: Failed to init i2s driver: %
+0x3c10c4f8  E (%lu) %s: Failed to enable channel: %
+0x3c10c524  E (%lu) %s: Failed to disable driver: %
+0x3c10c550  I (%lu) %s: Task stopped
+0x3c10c56c  E (%lu) %s: Mic init failed
+0x3c10c58c  task_mi
+0x3c10c598  E (%lu) %s: Task start failed: %
+0x3c10c5bc  W (%lu) %s: Task is already running
+0x3c10c5e4  Reset chip failed, Response val = %d - 0x%
+0x3c10c610  ERROR! ID NOT MATCH QMI8658 , Response id is 0x%
+0x3c10c644  wait for ctrl9 command done time out : %d val:%
+0x3c10c678  Clear ctrl9 command done flag timeout : %d val:%
+0x3c10c6b0  I (%lu) %s: Init QMI8658..
+0x3c10c6d0  E (%lu) %s: Failed to add QMI8658 I2C device: %
+0x3c10c704  E (%lu) %s: Failed to find QMI8658
+0x3c10c72c  I (%lu) %s: Device ID:%0
+0x3c10c748  E (%lu) %s: Task initialization failed
+0x3c10c774  task_im
+0x3c10c780  I (%lu) %s: Task is started.
+0x3c10c7a0  I (%lu) %s: Task is already running
+0x3c10c7c8  I (%lu) %s: Task stop requested
+0x3c10c7ec  TIM
+0x3c10c7f4  SILENC
+0x3c10c7fc  LOO
+0x3c10c804  FALLBAC
+0x3c10c810  fami_playe
+0x3c10c81c  I (%lu) %s: [NSF] track end: reason=%s elapsed=%u ms fade=%u ms loop_worst=%u u
+0x3c10c870  I (%lu) %s: [NSF] track change: %02d -> %02
+0x3c10c8a0  I (%lu) %s: [NSF] track %02d start, time=%ld ms fade=%ld m
+0x3c10c8e0  E (%lu) %s: open failed: %
+0x3c10c900  E (%lu) %s: invalid NSF size: %
+0x3c10c924  E (%lu) %s: allocate %u bytes faile
+0x3c10c94c  E (%lu) %s: short read: %u/%
+0x3c10c96c  E (%lu) %s: I2S is not initialize
+0x3c10c990  W (%lu) %s: NSF expansion chips 0x%02x are not emulate
+0x3c10c9cc  I (%lu) %s: playing %s, tracks=%d, start=%
+0x3c10c9fc  I (%lu) %s: [NSF] SILENCE detected: silence=%u m
+0x3c10ca30  I (%lu) %s: [NSF] LOOP detected: elapsed=%u ms approx=%u..%u ms cost=%u u
+0x3c10ca7c  I (%lu) %s: [NSF] auto next: reason=%
+0x3c10caa4  task_fami_playe
+0x3c10cab8  I (%lu) %s: task started on core 1, priority %
+0x3c10caec  nsf_playe
+0x3c10caf8  E (%lu) %s: load_prg failed (memory
+0x3c10cb20  I (%lu) %s: load_prg OK: banking=%
+0x3c10cb48  E (%lu) %s: VRC6 buffer setup failed: %
+0x3c10cb74  I (%lu) %s: VRC6 enabled (2 pulse + saw
+0x3c10cba0  E (%lu) %s: VRC6 initialization faile
+0x3c10cbc8  E (%lu) %s: No PSRAM for player (%u bytes
+0x3c10cbf4  W (%lu) %s: loop detector: %u-byte PSRAM allocation faile
+0x3c10cc30  W (%lu) %s: loop detector disabled: PSRAM event ring allocation faile
+0x3c10cc78  E (%lu) %s: nsf_file_load_memory faile
+0x3c10cca4  I (%lu) %s: memory load OK: tracks=%d name='%s
+0x3c10ccdc  I (%lu) %s: save_txt_progress: %s,pos:%
+0x3c10cd08  E (%lu) %s: Failed to open txt file:%s
+0x3c10cd34  E (%lu) %s: Reading text file: %
+0x3c10cd58  Out of memor
+0x3c10cd6b  dat
+0x3c10cd80  Ente
+0x3c10ce00   ,.;:-
+0x3c10ce08  Btn
+0x3c10ce10  Btn
+0x3c10ce18  Btn
+0x3c10ce20  Btn
+0x3c10ce28  Btn
+0x3c10ce30  Tex
+0x3c10ce40  Check bo
+0x3c10ce50  Option 
+0x3c10ce59  Option 
+0x3c10ce62  Option 
+0x3c10ce6c  Option 
+0x3c10ce75  Option 
+0x3c10ce7e  Option 
+0x3c10ce87  Option 
+0x3c10ce90  Option 
+0x3c10ce9c  usbd_ua
+0x3c10cea8  E (%lu) %s: Failed to read data from mi
+0x3c10ced4  E (%lu) %s: %s(%d): config is NUL
+0x3c10cef8  W (%lu) %s: uac device already initialize
+0x3c10cf24  E (%lu) %s: %s(%d): Failed to allocate memory for uac devic
+0x3c10cf64  E (%lu) %s: USB Device Stack Init Fai
+0x3c10cf8c  E (%lu) %s: %s(%d): Failed to create TinyUSB tas
+0x3c10cfc0  usb_mic_tas
