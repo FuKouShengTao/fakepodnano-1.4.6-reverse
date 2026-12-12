@@ -2,7 +2,7 @@
 
 > **原作者**：哔哩哔哩 UP 主「萨纳兰的黄昏」（Night7 Workshop，个人站 pressf5.run）
 > **原项目**：<https://oshwhub.com/planevina/fakepodnano-lossless-audioplayer>
-> **授权声明**：本逆向研究已获原作者授权；固件二进制与全部内置资源版权归原作者所有。
+> **授权声明**：本逆向研究已获原作者授权；原项目开源协议为 **CC BY-NC-SA 3.0**，本仓库内容以相同协议提供；固件二进制与全部内置资源版权归原作者所有。
 > **范围**：仅 ESP32-S3（CS43131）版本固件 1.4.6；本仓库为逆向研究笔记，非官方固件。
 
 分析对象：**官方 OTA 包** `FAKE_POD_NANO_CS43131_1.4.6_OTA_0x10000.bin`（官方发行版 1.4.6，约 2.0MB；本仓库不含固件本体，仅收录逆向产物，固件请自行从官方渠道获取）。全部结论基于该包本体，未混入任何二改固件。
@@ -18,7 +18,7 @@
 | firmware/seg3_0x42000020.bin | **IROM 代码段 1010K**（主体代码，objdump -b binary -m xtensa 反汇编对象） |
 | firmware/seg4_0x40378260.bin | IRAM 段 116K |
 | firmware/seg5_0x50000000.bin | RTC 段 32B |
-| disasm/seg3_IROM.asm | **IROM 代码段全量反汇编**（43.9 万行，90.7% 有效指令），先读这个 |
+| disasm/seg3_IROM.asm | **IROM 代码段全量反汇编**（43.9 万行，90.7% 有效指令），先读这个。仅供研究参考，不构成对原固件代码的再分发许可 |
 | strings/ota146_strings.txt | 原始全量 strings 提取（292KB，无地址） |
 | strings/drom_strings_addr.txt | DROM 全段带虚拟地址字符串 5228 条 |
 | strings/app_rodata_strings.txt | app 业务字符串区 0x3c100000-0x3c10d000 共 1606 条（**日常查这个**） |
@@ -46,3 +46,7 @@ xtensa 反汇编器需要 ELF 里编译期写入的 ISA 配置（.xt.prop 段）
 4. `objdump -d -j .flash.text seg3.elf > out.asm`
 
 局限：l32r 字面量池被强解成指令（可按 `ee.vmulas.*` 等明显非法 FP 助记符辨认，约占 3%）；IRAM 两段未做（借壳布局不匹配）。进阶路线：Ghidra + ytanneau/ghidra-xtensa 扩展可做数据流级反编译。
+
+## 使用者义务与免责声明
+
+使用者应自行确保其对目标固件的获取与使用符合当地法律及原项目条款（CC BY-NC-SA 3.0）；本仓库内容仅供学习与研究，作者不对任何滥用或商业性使用承担责任，亦不对因使用本仓库内容造成的任何损失负责。
