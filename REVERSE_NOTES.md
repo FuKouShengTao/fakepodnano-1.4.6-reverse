@@ -87,3 +87,11 @@ D. 掏内置资源: esptool read_flash 0x610000 0x9E0000 解 ASST 包
 - 产物：disasm/seg3_IROM.asm（43.9 万行 / 15.6MB / 14.0 万有效指令）；literal 错位区 ≈1.4 万行（ee.vmulas.* 垃圾 FP 助记符可辨）
 - IRAM（seg2 0x40374000 / seg4 0x40378260）未反汇编：借壳 section 布局不匹配，待 Ghidra 路线
 - 教训：pwsh 5 的 `>` 重定向输出 UTF-16；objcopy --remove-section 通配 `'.xt.prop.*'` 不匹配精确名 `.xt.prop`（有 708KB 聚合 prop 残留）
+
+## 2026-12-13 可读性增强（字符串 xref + 符号恢复 + 伪 C）
+
+- 实测可读性：94-96% 指令正确解码（污染集中在头部 literal pool）；函数边界由 entry 指令定位（2679 个）
+- **字符串 xref**：l32r→literal 池值→DROM 字符串三级解析，日志文本就地内联（`; "app_ini"`）
+- **符号恢复**：按函数内字符串特征启发式命名（wifi/ble/ota/llm/fs/…），504/2680 命名，索引表 function_map.txt 附特征串
+- **伪 C**：寄存器常量/字符串传播（深度截断防指数膨胀）+ goto 控制流，2680 函数 8.3MB；间接调用（callx8 经 ROM/IRAM 指针）保留地址
+- 教训：operands 内嵌第二个 tab（parts[3]+），解析必须 slice(2).join(" ")；寄存器表达式传播要 cap 长度否则指数膨胀（Node 字符串上限 512MB）
