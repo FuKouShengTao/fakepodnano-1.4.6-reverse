@@ -24,7 +24,10 @@ BLE 传输协议、OTA 通道与资源系统。**不含固件本体**，仅收�
 | 文件 | 说明 |
 |---|---|
 | `REVERSE_NOTES.md` | 逆向笔记：镜像结构 / BLE 协议 / OTA 通道 / 资源系统 / 彩蛋全表 |
-| `disasm/seg3_IROM.asm` | IROM 代码段全量反汇编（43.9 万行，90.7% 有效指令）。仅供研究参考，不构成对原固件代码的再分发许可 |
+| `disasm/seg3_IROM.asm` | IROM 代码段全量反汇编（43.9 万行，94-96% 有效指令）。仅供研究参考，不构成对原固件代码的再分发许可 |
+| `disasm/seg3_IROM.xref.asm` | **增强版反汇编**：l32r 行尾内联 DROM 字符串注释、call8 标注目标函数名、2680 个函数头带特征摘要（**先读这个**） |
+| `disasm/pseudo_decompiled.c` | **伪 C 反编译**（2680 函数，8.2MB）：寄存器传播 + 字符串内联 + goto 控制流的类 C 骨架 |
+| `disasm/function_map.txt` | 函数索引表：504 个函数按字符串特征命名（ota_/ble_/llm_/wifi_…），附特征字符串 |
 | `strings/app_rodata_strings.txt` | app 业务字符串区 1606 条（**日常查这个**） |
 | `strings/drom_strings_addr.txt` | DROM 全段带虚拟地址字符串 5228 条 |
 | `strings/ota146_strings.txt` | 原始全量 strings（292KB） |
@@ -41,7 +44,7 @@ BLE 传输协议、OTA 通道与资源系统。**不含固件本体**，仅收�
 ### 反汇编方法
 
 xtensa 反汇编器需要 ELF 内编译期 ISA 配置（.xt.prop），纯 binary 喂 objdump 是空输出。
-可行流程（90.7% 有效指令）：`objcopy` 转 object → `ld` 包 ELF → 伪造全段 INSNS prop（flags=0x02）→ `objdump -d -j .flash.text`。
+可行流程（94-96% 有效指令）：`objcopy` 转 object → `ld` 包 ELF → 伪造全段 INSNS prop（flags=0x02）→ `objdump -d -j .flash.text`。
 详见 `REVERSE_NOTES.md`「反汇编攻坚记录」。进阶路线：Ghidra + ytanneau/ghidra-xtensa。
 
 ### 授权与使用义务
